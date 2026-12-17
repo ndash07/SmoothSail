@@ -186,8 +186,6 @@ More detail:
 - Compliance findings are **screening aids, not legal advice or clearance**. Missing information is shown as "needs input", never as "all clear".
 - Congestion results describe current port conditions, not conditions when the ship arrives.
 
-## Attribution
 
-I’m [Nikhil (@ndash07)](https://github.com/ndash07), a member of the team that built SmoothSail. This copy preserves the commit history of [our original repository](https://github.com/ParamSachdeva07/SmoothSail).
 
 The map is rendered with Mapbox GL using the Mapbox Light style (© Mapbox, © OpenStreetMap). The globe dots and the fallback land mask use public-domain [Natural Earth](https://www.naturalearthdata.com/) data. Routing land screening uses GSHHG. Forecasts come from ECMWF Open Data and Copernicus Marine. The sea network is Eurostat SeaRoute.
