@@ -1,8 +1,12 @@
 # SmoothSail
 
-**Plan a container voyage and find out what could stop it, before the ship leaves port.**
+**1st place out of 200 submissions** · **£3,500 prize** · Encode Google DeepMind × MongoDB Hackathon
 
-SmoothSail compares the fastest, cheapest and lowest-CO₂ routes between two ports, using live wind, wave and current forecasts. AI agents then check the voyage and its cargo for compliance risks. Every finding cites the official source it is based on.
+[**Watch the video demo**](https://drive.google.com/file/d/1RrOenhWoUMx5nyAwr4O1QjZt29YZQeEU/view?usp=sharing) · [**Try the live voyage planner**](https://smoothsail.paramsachdeva81.workers.dev/)
+
+Before departure, shipping teams need to compare routes and check regulations scattered across multiple sources. I co-built SmoothSail to bring both tasks into one container voyage planner.
+
+Choose two ports and a departure date to compare **cost, transit time and CO₂ emissions** across routes. SmoothSail uses live wind, wave and ocean current forecasts to estimate how each voyage will unfold. AI agents flag cargo and compliance risks and cite official sources so the team can check each finding.
 
 ---
 
@@ -183,5 +187,7 @@ More detail:
 - Congestion results describe current port conditions, not conditions when the ship arrives.
 
 ## Attribution
+
+I’m [Nikhil (@ndash07)](https://github.com/ndash07), a member of the team that built SmoothSail. This copy preserves the commit history of [our original repository](https://github.com/ParamSachdeva07/SmoothSail).
 
 The map is rendered with Mapbox GL using the Mapbox Light style (© Mapbox, © OpenStreetMap). The globe dots and the fallback land mask use public-domain [Natural Earth](https://www.naturalearthdata.com/) data. Routing land screening uses GSHHG. Forecasts come from ECMWF Open Data and Copernicus Marine. The sea network is Eurostat SeaRoute.
